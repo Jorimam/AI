@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madbrains NFT Marketplace</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-left">
+                    <div class="logo">
+                        <h1>Madbrains</h1>
+                        <span>NFT Marketplace</span>
+                    </div>
+                </div>
+                <div class="nav-center">
+                    <ul class="nav-menu">
+                        <li><a href="#" class="nav-link active">Marketplace</a></li>
+                        <li><a href="#" class="nav-link">Collections</a></li>
+                        <li><a href="#" class="nav-link">Create</a></li>
+                        <li><a href="#" class="nav-link">Community</a></li>
+                    </ul>
+                </div>
+                <div class="nav-right">
+                    <button class="btn-search">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                    </button>
+                    <button class="btn-wallet">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                            <path d="M2 10h20"></path>
+                        </svg>
+                        Connect Wallet
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h2 class="hero-title">Discover, Collect, and Sell Extraordinary NFTs</h2>
+                <p class="hero-subtitle">Madbrains is the world's first and largest NFT marketplace</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">200K+</span>
+                        <span class="stat-label">Artworks</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">50K+</span>
+                        <span class="stat-label">Artists</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100K+</span>
+                        <span class="stat-label">Collectors</span>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <button class="btn-primary">Explore</button>
+                    <button class="btn-secondary">Create</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-nft-grid">
+                    <div class="nft-card featured">
+                        <img src="https://picsum.photos/seed/nft1/300/300.jpg" alt="Featured NFT">
+                        <div class="nft-overlay">
+                            <span class="nft-price">2.5 ETH</span>
+                        </div>
+                    </div>
+                    <div class="nft-card">
+                        <img src="https://picsum.photos/seed/nft2/200/200.jpg" alt="NFT">
+                    </div>
+                    <div class="nft-card">
+                        <img src="https://picsum.photos/seed/nft3/200/200.jpg" alt="NFT">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Collections -->
+    <section class="trending">
+        <div class="container">
+            <div class="section-header">
+                <h3>Trending Collections</h3>
+                <a href="#" class="view-all">View All →</a>
+            </div>
+            <div class="collections-grid">
+                <div class="collection-card">
+                    <div class="collection-image">
+                        <img src="https://picsum.photos/seed/collection1/400/400.jpg" alt="Collection">
+                        <div class="collection-rank">#1</div>
+                    </div>
+                    <div class="collection-info">
+                        <h4>CryptoPunks</h4>
+                        <div class="collection-stats">
+                            <span class="stat-item">
+                                <span class="label">Floor Price</span>
+                                <span class="value">65.5 ETH</span>
+                            </span>
+                            <span class="stat-item">
+                                <span class="label">Volume</span>
+                                <span class="value">12.5K ETH</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="collection-card">
+                    <div class="collection-image">
+                        <img src="https://picsum.photos/seed/collection2/400/400.jpg" alt="Collection">
+                        <div class="collection-rank">#2</div>
+                    </div>
+                    <div class="collection-info">
+                        <h4>Bored Ape Yacht Club</h4>
+                        <div class="collection-stats">
+                            <span class="stat-item">
+                                <span class="label">Floor Price</span>
+                                <span class="value">92.8 ETH</span>
+                            </span>
+                            <span class="stat-item">
+                                <span class="label">Volume</span>
+                                <span class="value">320K ETH</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="collection-card">
+                    <div class="collection-image">
+                        <img src="https://picsum.photos/seed/collection3/400/400.jpg" alt="Collection">
+                        <div class="collection-rank">#3</div>
+                    </div>
+                    <div class="collection-info">
+                        <h4>Art Blocks</h4>
+                        <div class="collection-stats">
+                            <span class="stat-item">
+                                <span class="label">Floor Price</span>
+                                <span class="value">2.1 ETH</span>
+                            </span>
+                            <span class="stat-item">
+                                <span class="label">Volume</span>
+                                <span class="value">85K ETH</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured NFTs -->
+    <section class="featured-nfts">
+        <div class="container">
+            <div class="section-header">
+                <h3>Featured NFTs</h3>
+                <div class="filter-tabs">
+                    <button class="tab active">All</button>
+                    <button class="tab">Art</button>
+                    <button class="tab">Gaming</button>
+                    <button class="tab">Music</button>
+                    <button class="tab">Photography</button>
+                </div>
+            </div>
+            <div class="nfts-grid">
+                <div class="nft-item">
+                    <div class="nft-image">
+                        <img src="https://picsum.photos/seed/featured1/300/300.jpg" alt="NFT">
+                        <div class="nft-actions">
+                            <button class="action-btn">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </button>
+                            <button class="action-btn">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="18" cy="5" r="3"></circle>
+                                    <circle cx="6" cy="12" r="3"></circle>
+                                    <circle cx="18" cy="19" r="3"></circle>
+                                    <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                                    <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="nft-info">
+                        <h4>Cosmic Dream #142</h4>
+                        <div class="nft-creator">
+                            <img src="https://picsum.photos/seed/creator1/30/30.jpg" alt="Creator">
+                            <span>@artistname</span>
+                        </div>
+                        <div class="nft-price-info">
+                            <span class="current-price">1.5 ETH</span>
+                            <span class="price-change positive">+12.5%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="nft-item">
+                    <div class="nft-image">
+                        <img src="https://picsum.photos/seed/featured2/300/300.jpg" alt="NFT">
+                        <div class="nft-actions">
+                            <button class="action-btn">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </button>
+                            <button class="action-btn">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="18" cy="5" r="3"></circle>
+                                    <circle cx="6" cy="12" r="3"></circle>
+                                    <circle cx="18" cy="19" r="3"></circle>
+                                    <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                                    <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="nft-info">
+                        <h4>Digital Phoenix</h4>
+                        <div class="nft-creator">
+                            <img src="https://picsum.photos/seed/creator2/30/30.jpg" alt="Creator">
+                            <span>@digitalart</span>
+                        </div>
+                        <div class="nft-price-info">
+                            <span class="current-price">0.8 ETH</span>
+                            <span class="price-change negative">-5.2%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="nft-item">
+                    <div class="nft-image">
+                        <img src="https://picsum.photos/seed/featured3/300/300.jpg" alt="NFT">
+                        <div class="nft-actions">
+                            <button class="action-btn">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </button>
+                            <button class="action-btn">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="18" cy="5" r="3"></circle>
+                                    <circle cx="6" cy="12" r="3"></circle>
+                                    <circle cx="18" cy="19" r="3"></circle>
+                                    <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                                    <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="nft-info">
+                        <h4>Neon City</h4>
+                        <div class="nft-creator">
+                            <img src="https://picsum.photos/seed/creator3/30/30.jpg" alt="Creator">
+                            <span>@neonartist</span>
+                        </div>
+                        <div class="nft-price-info">
+                            <span class="current-price">2.2 ETH</span>
+                            <span class="price-change positive">+8.7%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="nft-item">
+                    <div class="nft-image">
+                        <img src="https://picsum.photos/seed/featured4/300/300.jpg" alt="NFT">
+                        <div class="nft-actions">
+                            <button class="action-btn">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </button>
+                            <button class="action-btn">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="18" cy="5" r="3"></circle>
+                                    <circle cx="6" cy="12" r="3"></circle>
+                                    <circle cx="18" cy="19" r="3"></circle>
+                                    <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                                    <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="nft-info">
+                        <h4>Abstract Mind</h4>
+                        <div class="nft-creator">
+                            <img src="https://picsum.photos/seed/creator4/30/30.jpg" alt="Creator">
+                            <span>@abstract</span>
+                        </div>
+                        <div class="nft-price-info">
+                            <span class="current-price">3.5 ETH</span>
+                            <span class="price-change positive">+15.3%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3>Madbrains</h3>
+                        <span>NFT Marketplace</span>
+                    </div>
+                    <p>The world's first and largest NFT marketplace</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zM5.838 12a6.162 6.162 0 1112.324 0 6.162 6.162 0 01-12.324 0zM12 16a4 4 0 110-8 4 4 0 010 8zm4.965-10.405a1.44 1.44 0 112.881.001 1.44 1.44 0 01-2.881-.001z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Marketplace</h4>
+                    <ul>
+                        <li><a href="#">All NFTs</a></li>
+                        <li><a href="#">Art</a></li>
+                        <li><a href="#">Gaming</a></li>
+                        <li><a href="#">Memberships</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Platform Status</a></li>
+                        <li><a href="#">Partners</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Madbrains NFT Marketplace. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
